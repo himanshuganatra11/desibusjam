@@ -3,8 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CreativeBrainz games</title>
-<meta name="description" content="Mobile puzzle games by CreativeBrainz Technologies, Navi Mumbai, India.">
+<title>Desi Bus Jam</title>
+<meta name="description" content="Clear the traffic jam! Tap a bus, match the colours and travel across India.">
+<meta property="og:title" content="Desi Bus Jam">
+<meta property="og:description" content="Clear the traffic jam! Tap a bus, match the colours and travel across India.">
+<meta property="og:image" content="https://himanshuganatra11.github.io/desibusjam/images/share.jpg">
+<link rel="icon" href="images/icon.png">
 <style>
 @font-face{font-family:Lilita;src:url(images/lilita.woff2) format("woff2");font-display:swap}
 *{box-sizing:border-box;min-width:0}
@@ -20,29 +24,48 @@ footer{background:#16225f;color:#fff;padding:32px 0;font-size:16px}
 footer a{color:#ffd60a;display:inline-block;padding:8px 18px 8px 0}
 footer p{margin:8px 0 0}
 
-body{background:#ffc928;min-height:100vh;display:flex;flex-direction:column}
-main{flex:1;width:100%;max-width:1120px;margin:0 auto;padding:48px 20px 60px}
-h1{font-size:clamp(36px,6vw,60px)}
-.lead{margin:10px 0 32px;font-size:19px}
-.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
-article{background:#fff;border-radius:22px;overflow:hidden}
-article .art{aspect-ratio:1024/500;width:100%;object-fit:cover}
-.knot{background:#1748c8;display:block}
-article div{padding:22px 24px 26px}
-h2{font-size:30px}
-article p{margin:8px 0 12px}
-article a{display:inline-block;padding:8px 18px 8px 0}
+.hero{background:#8abcf0 url(images/hero.jpg) 62% bottom/cover;min-height:min(56.25vw,820px)}
+.hero .wrap{padding-top:clamp(28px,4vw,56px)}
+.hero h1{font-size:clamp(54px,8vw,112px);line-height:.95;color:#fff;-webkit-text-stroke:.16em #1748c8;paint-order:stroke fill}
+.hero h1 span{display:block;color:#ffd60a;-webkit-text-stroke-color:#d91f2b}
+.pitch{background:#ffc928;padding:34px 0}
+.pitch .wrap{display:flex;flex-wrap:wrap;gap:22px 40px;align-items:center;justify-content:space-between}
+.pitch h2{font-size:clamp(28px,3.6vw,42px);max-width:17em}
+.pitch p{margin:8px 0 0;max-width:34em}
+.pitch small{display:block;font-size:16px;margin-top:10px;text-align:center}
+.shots{padding:52px 0}
+.shots h2,.more h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:22px}
+.shots ul{list-style:none;margin:0;padding:0 0 14px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory}
+.shots li{flex:0 0 min(62vw,250px);scroll-snap-align:start}
+.shots img{border-radius:18px}
+.more{background:#1748c8;color:#fff;padding:52px 0}
+.more dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 36px}
+.more dt{font:400 25px/1.15 Lilita,"Arial Black",sans-serif;color:#ffd60a}
+.more dd{margin:6px 0 0}
+@media(max-width:700px){.hero{min-height:128vw;background-position:72% bottom;background-size:auto 100%}.hero .wrap{text-align:center}}
 </style>
 </head>
 <body>
+<header class="hero"><div class="wrap"><h1><span>DESI</span>BUS JAM</h1></div></header>
 <main>
-<h1>CreativeBrainz games</h1>
-<p class="lead">Mobile puzzle games made in Navi Mumbai, India.</p>
-<div class="games">
-<article><img class="art" src="images/desibusjam.jpg" width="1024" height="500" alt="Desi Bus Jam: colourful buses in an Indian traffic jam"><div><h2>Desi Bus Jam</h2><p>Clear the traffic jam! Tap a bus, match the colours and travel across India.</p><a href="desibusjam/">See the game</a><a href="desibusjam/privacy-policy.html">Privacy policy</a></div></article>
-<article><svg class="art knot" viewBox="0 0 1024 500" role="img" aria-label="Arrow Knot: arrows crossing each other" fill="none" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"><path d="M150 380H420V130H640" stroke="#ffd60a"/><path d="M590 80l54 50-54 50" stroke="#ffd60a"/><path d="M290 110V270H760V400" stroke="#fff"/><path d="M710 352l50 54 50-54" stroke="#fff"/><path d="M880 140H760" stroke="#ff5a7a"/><path d="M806 92l-52 48 52 48" stroke="#ff5a7a"/></svg><div><h2>Arrow Knot</h2><p>Tap the arrows in the right order and untangle the knot.</p><a href="arrowknot/arrowknot-privacy-policy.html">Privacy policy</a></div></article>
+<section class="pitch"><div class="wrap">
+<div><h2>The whole chowk is jammed. Only you can clear it.</h2><p>Tap a bus that has a clear way out, park it, and let passengers of the same colour get on.</p></div>
+<div>
+<!-- When the game is live, replace the next line with:
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.creativebrainz.desibusjam">Get it on Google Play</a> -->
+<a class="btn" href="demo.html">Play the demo</a><small>Coming soon on Google Play</small>
 </div>
+</div></section>
+<section class="shots"><div class="wrap"><h2>See the game</h2><ul tabindex="0" aria-label="Screenshots"><li><img src="images/screen_1.jpg" width="540" height="960" alt="A full traffic jam of buses" loading="lazy"></li><li><img src="images/screen_2.jpg" width="540" height="960" alt="Tapping a bus and matching colours" loading="lazy"></li><li><img src="images/screen_3.jpg" width="540" height="960" alt="A Diwali level" loading="lazy"></li><li><img src="images/screen_4.jpg" width="540" height="960" alt="A level in Gujarat" loading="lazy"></li><li><img src="images/screen_5.jpg" width="540" height="960" alt="The band parade" loading="lazy"></li><li><img src="images/screen_6.jpg" width="540" height="960" alt="The garage with bus styles" loading="lazy"></li><li><img src="images/screen_7.jpg" width="540" height="960" alt="The horn shop" loading="lazy"></li><li><img src="images/screen_8.jpg" width="540" height="960" alt="A Dimaag puzzle" loading="lazy"></li></ul></div></section>
+<section class="more"><div class="wrap"><h2>What is inside</h2><dl>
+<div><dt>1000 levels</dt><dd>A trip through 100 districts in 10 states of India.</dd></div>
+<div><dt>22 festivals</dt><dd>From Holi and Diwali to Onam, Pongal and Durga Puja.</dd></div>
+<div><dt>Your own buses</dt><dd>Marigold, Truck Art, Maharaja, Chai Stall and more styles.</dd></div>
+<div><dt>14 truck horns</dt><dd>Loud, fast and desi, from Pom Pom to Punjabi Tadka.</dd></div>
+<div><dt>Dimaag puzzles</dt><dd>Special brain levels for when you want to think hard.</dd></div>
+<div><dt>Daily challenge</dt><dd>A new jam to clear every day, with a reward.</dd></div>
+</dl></div></section>
 </main>
-<footer><div class="wrap"><p>© 2026 CreativeBrainz Technologies, Navi Mumbai, India</p></div></footer>
+<footer><div class="wrap"><a href="privacy-policy.html">Privacy policy</a><a href="privacy-policy.html#contact">Contact</a><p>© 2026 CreativeBrainz Technologies, Navi Mumbai, India</p></div></footer>
 </body>
 </html>
