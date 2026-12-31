@@ -1,0 +1,8 @@
+{
+  "rewarded": true,
+  "breaks": true,
+  "firstLevel": 5,
+  "secondLevel": 10,
+  "everyWins": 3,
+  "gapSeconds": 180
+}
